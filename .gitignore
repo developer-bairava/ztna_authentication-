@@ -1,0 +1,20 @@
+# Environment files
+.env
+!.env.example
+
+# Node
+node_modules/
+dist/
+
+# Backend
+backend/src/generated/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
